@@ -10,6 +10,8 @@ export type Project = {
   architectureImage?: string; // image id for architecture diagram
   tags: string[];
   markdown: string;
+  liveLink?: string;
+  repoLink?: string;
 };
 
 export type Experience = {

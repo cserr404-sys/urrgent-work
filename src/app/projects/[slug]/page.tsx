@@ -5,7 +5,9 @@ import { Card, CardContent } from '@/components/ui/card';
 import Image from 'next/image';
 import { getPlaceholderImage } from '@/lib/helpers';
 import { AiSummaryGenerator } from '@/components/ai-summary-generator';
-import { Layers } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { ExternalLink, Github, Layers } from 'lucide-react';
+import Link from 'next/link';
 
 type Props = {
   params: { slug: string };
@@ -32,10 +34,30 @@ export default function ProjectDetailPage({ params }: Props) {
         <div className="space-y-4 mb-8">
           <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary">{project.title}</h1>
           <p className="text-lg text-muted-foreground">{project.longDescription}</p>
-          <div className="flex flex-wrap gap-2">
-            {project.tags.map((tag) => (
-              <Badge key={tag} variant="secondary" className="text-sm">{tag}</Badge>
-            ))}
+          <div className="flex flex-wrap items-center gap-4">
+            <div className="flex flex-wrap gap-2">
+              {project.tags.map((tag) => (
+                <Badge key={tag} variant="secondary" className="text-sm">{tag}</Badge>
+              ))}
+            </div>
+            <div className="flex items-center gap-2">
+              {project.repoLink && (
+                  <Button asChild variant="outline" size="sm">
+                      <Link href={project.repoLink} target="_blank">
+                          <Github className="mr-2 h-4 w-4" />
+                          View Code
+                      </Link>
+                  </Button>
+              )}
+              {project.liveLink && (
+                  <Button asChild variant="outline" size="sm">
+                      <Link href={project.liveLink} target="_blank">
+                          <ExternalLink className="mr-2 h-4 w-4" />
+                          Live Demo
+                      </Link>
+                  </Button>
+              )}
+            </div>
           </div>
         </div>
 

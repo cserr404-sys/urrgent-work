@@ -23,6 +23,8 @@ export const projects: Project[] = [
     image: 'project-nexus',
     architectureImage: 'er-diagram-nexus',
     tags: ['Microservices', 'Kubernetes', 'Kafka', 'Go', 'PostgreSQL', 'featured'],
+    repoLink: 'https://github.com/example/nexus',
+    liveLink: 'https://nexus.example.com',
     markdown: `
 # Project Nexus: Technical Deep-Dive
 
@@ -61,6 +63,7 @@ One of the main challenges was ensuring data consistency across services. We imp
     image: 'project-apollo',
     architectureImage: 'architecture-apollo',
     tags: ['React', 'TypeScript', 'Design System', 'Figma', 'Storybook', 'featured'],
+    repoLink: 'https://github.com/example/apollo',
     markdown: `
 # Project Apollo: Building a Cohesive UX
 
@@ -112,6 +115,7 @@ export const Button = ({ label, primary = false, ...props }: ButtonProps) => {
     longDescription: 'Project Sentinel is a security-as-a-service platform that automates vulnerability scanning, threat detection, and incident response. It integrates with cloud providers and CI/CD pipelines to provide continuous security. The system successfully identified and mitigated several critical vulnerabilities before they could be exploited.',
     image: 'project-sentinel',
     tags: ['Cybersecurity', 'Python', 'AWS', 'CI/CD', 'DevSecOps', 'featured'],
+    liveLink: 'https://sentinel.example.com',
     markdown: `
 # Project Sentinel: Proactive Security Automation
 
@@ -150,6 +154,7 @@ print(check_vulnerability("http://example.com"))
     longDescription: 'Project Orion is a web-based BI tool that provides executives with real-time insights into business performance. It features customizable dashboards, data filtering, and the ability to drill down into specific metrics. The platform is built with a modern frontend framework and connects to a data warehouse for fast query performance.',
     image: 'project-orion',
     tags: ['Data Visualization', 'React', 'D3.js', 'Node.js', 'BigQuery'],
+    repoLink: 'https://github.com/example/orion',
     markdown: `
 # Project Orion: Data-Driven Decision Making
 
