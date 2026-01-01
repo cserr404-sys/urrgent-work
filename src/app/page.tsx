@@ -83,12 +83,6 @@ export default function Home() {
       <section className="w-full py-12 md:py-24 lg:py-32 border-t">
         <div className="container px-4 md:px-6">
           <div className="flex flex-col items-center space-y-4 text-center">
-            <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl">
-              Ready to see more?
-            </h2>
-            <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Dive deeper into my work, learn about my journey, or get in touch.
-            </p>
             <div className="flex flex-col gap-2 min-[400px]:flex-row">
               <Button asChild size="lg">
                 <Link href="/projects">Projects</Link>
