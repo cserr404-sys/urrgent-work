@@ -21,7 +21,7 @@ export const projects: Project[] = [
     longDescription: 'Project Nexus is a comprehensive platform designed to ingest, process, and analyze high-velocity data streams in real-time. It uses a microservices architecture orchestrated with Kubernetes to ensure scalability and resilience. The core challenge was minimizing latency while handling unpredictable data bursts.',
     image: 'project-nexus',
     architectureImage: 'er-diagram-nexus',
-    tags: ['Microservices', 'Kubernetes', 'Kafka', 'Go', 'PostgreSQL'],
+    tags: ['Microservices', 'Kubernetes', 'Kafka', 'Go', 'PostgreSQL', 'featured'],
     markdown: `
 # Project Nexus: Technical Deep-Dive
 
@@ -59,7 +59,7 @@ One of the main challenges was ensuring data consistency across services. We imp
     longDescription: 'Project Apollo is an internal design system created to unify the user experience across all company products. It includes a comprehensive component library built with React and TypeScript, extensive documentation, and Figma design kits. A major outcome was a 50% reduction in UI development time.',
     image: 'project-apollo',
     architectureImage: 'architecture-apollo',
-    tags: ['React', 'TypeScript', 'Design System', 'Figma', 'Storybook'],
+    tags: ['React', 'TypeScript', 'Design System', 'Figma', 'Storybook', 'featured'],
     markdown: `
 # Project Apollo: Building a Cohesive UX
 
@@ -110,7 +110,7 @@ export const Button = ({ label, primary = false, ...props }: ButtonProps) => {
     description: 'An automated security monitoring and threat detection platform.',
     longDescription: 'Project Sentinel is a security-as-a-service platform that automates vulnerability scanning, threat detection, and incident response. It integrates with cloud providers and CI/CD pipelines to provide continuous security. The system successfully identified and mitigated several critical vulnerabilities before they could be exploited.',
     image: 'project-sentinel',
-    tags: ['Cybersecurity', 'Python', 'AWS', 'CI/CD', 'DevSecOps'],
+    tags: ['Cybersecurity', 'Python', 'AWS', 'CI/CD', 'DevSecOps', 'featured'],
     markdown: `
 # Project Sentinel: Proactive Security Automation
 

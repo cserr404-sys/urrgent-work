@@ -9,6 +9,7 @@ import { getPlaceholderImage } from '@/lib/helpers';
 
 export default function Home() {
   const avatarImage = getPlaceholderImage('kd-avatar');
+  const featuredProjects = projects.filter(p => p.tags.includes('featured'));
   
   return (
     <div className="flex flex-col items-center justify-center">
@@ -95,7 +96,7 @@ export default function Home() {
           </div>
 
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-2">
-            {projects.map((project) => {
+            {featuredProjects.map((project) => {
               const image = getPlaceholderImage(project.image);
               return (
                 <Link href={`/projects/${project.slug}`} key={project.id} className="group">
