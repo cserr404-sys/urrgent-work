@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { ArrowRight, Code, Database, Layers, ShieldCheck, Briefcase, GraduationCap, Award, CheckCircle, ExternalLink, Download } from "lucide-react";
 import { skills, projects, experience, certificates } from "@/lib/data";
 import { getPlaceholderImage } from '@/lib/helpers';
+import { JumbleText } from "@/components/ui/jumble-text";
 
 export default function Home() {
   const avatarImage = getPlaceholderImage('kd-avatar');
@@ -19,7 +20,7 @@ export default function Home() {
             <div className="flex flex-col justify-center space-y-4">
               <div className="space-y-2">
                 <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none font-headline text-primary">
-                  KD Labs: Engineering Digital Solutions
+                  KD Labs: Engineering Digital <JumbleText text="Solutions" />
                 </h1>
                 <p className="max-w-[600px] text-muted-foreground md:text-xl">
                   A personal portfolio showcasing dynamic, database-driven projects with a focus on robust architecture, clean code, and seamless user experiences.
