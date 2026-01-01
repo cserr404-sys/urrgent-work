@@ -21,6 +21,9 @@ import {
   Award,
   Sparkles,
   LogOut,
+  User,
+  Book,
+  PenSquare,
 } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { getPlaceholderImage } from '@/lib/helpers';
@@ -31,6 +34,10 @@ const navItems = [
   { href: '/admin/skills', label: 'Skills', icon: Sparkles },
   { href: '/admin/experience', label: 'Experience', icon: Briefcase },
   { href: '/admin/certificates', label: 'Certificates', icon: Award },
+  { href: '/admin/core-skills', label: 'Core Skills', icon: Code },
+  { href: '/admin/about-me', label: 'About Me', icon: User },
+  { href: '/admin/my-journey', label: 'My Journey', icon: Book },
+  { href: '/admin/what-i-do', label: 'What I Do', icon: PenSquare },
 ];
 
 export default function AdminLayout({
