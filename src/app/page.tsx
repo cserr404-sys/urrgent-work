@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from '@/components/ui/badge';
-import { ArrowRight, Code, Database, Layers, ShieldCheck, Briefcase, GraduationCap, Award, CheckCircle, ExternalLink, Download } from "lucide-react";
+import { ArrowRight, Code, Database, Layers, ShieldCheck, Briefcase, GraduationCap, Award, CheckCircle, ExternalLink, Download, Zap } from "lucide-react";
 import { skills, projects, experience, certificates } from "@/lib/data";
 import { getPlaceholderImage } from '@/lib/helpers';
 import { JumbleText } from "@/components/ui/jumble-text";
@@ -11,6 +11,7 @@ import { JumbleText } from "@/components/ui/jumble-text";
 export default function Home() {
   const avatarImage = getPlaceholderImage('kd-avatar');
   const featuredProjects = projects.filter(p => p.tags.includes('featured'));
+  const whatIDoImage = getPlaceholderImage('what-i-do');
   
   return (
     <div className="flex flex-col items-center justify-center">
@@ -71,27 +72,49 @@ export default function Home() {
       </section>
       
       <section id="skills" className="w-full py-12 md:py-24 lg:py-32 bg-secondary/50">
-        <div className="container px-4 md:px-6">
-          <div className="flex flex-col items-center justify-center space-y-4 text-center">
-            <div className="space-y-2">
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Core Competencies</h2>
-              <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                Leveraging a modern tech stack to build scalable and efficient applications.
-              </p>
+        <div className="container grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="flex justify-center">
+                <Image
+                    src={whatIDoImage.imageUrl}
+                    alt={whatIDoImage.description}
+                    data-ai-hint={whatIDoImage.imageHint}
+                    width={500}
+                    height={500}
+                    className="object-contain"
+                />
             </div>
-          </div>
-          <div className="mx-auto grid max-w-5xl grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 py-12">
-            {skills.map((skill) => (
-              <div key={skill.name} className="flex flex-col items-center justify-center space-y-2">
-                <div className="p-4 bg-background rounded-full shadow-md hover:shadow-lg transition-shadow">
-                  <skill.icon className="h-10 w-10 text-primary" />
+            <div className="space-y-8">
+                <div className="space-y-2">
+                    <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">What I do</h2>
+                    <p className="text-muted-foreground text-lg">A full-stack developer passionate about building modern web applications and exploring new technologies.</p>
                 </div>
-                <p className="text-lg font-medium">{skill.name}</p>
-              </div>
-            ))}
-          </div>
+                <div className="flex flex-wrap gap-x-6 gap-y-4">
+                    {skills.map((skill) => (
+                    <div key={skill.name} className="flex flex-col items-center justify-center space-y-2 text-center group">
+                        <div className="p-3 bg-background rounded-full shadow-md group-hover:shadow-lg transition-all duration-300 group-hover:scale-110">
+                            <skill.icon className="h-8 w-8 text-primary" />
+                        </div>
+                        <p className="text-sm font-medium">{skill.name}</p>
+                    </div>
+                    ))}
+                </div>
+                 <ul className="space-y-4 text-lg">
+                    <li className="flex items-start">
+                        <Zap className="h-6 w-6 mr-3 text-accent flex-shrink-0 mt-1" />
+                        <span>Develop highly interactive Front-end / User Interfaces for web and mobile applications.</span>
+                    </li>
+                    <li className="flex items-start">
+                        <Zap className="h-6 w-6 mr-3 text-accent flex-shrink-0 mt-1" />
+                        <span>Build robust and scalable back-end services and APIs.</span>
+                    </li>
+                    <li className="flex items-start">
+                        <Zap className="h-6 w-6 mr-3 text-accent flex-shrink-0 mt-1" />
+                        <span>Integrate third-party services such as Firebase and AWS.</span>
+                    </li>
+                </ul>
+            </div>
         </div>
-      </section>
+    </section>
 
       <section id="projects" className="w-full py-12 md:py-24 lg:py-32 border-t">
         <div className="container py-12 md:py-16">

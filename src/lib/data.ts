@@ -10,6 +10,7 @@ import {
   Smartphone,
   Layers,
   Palette,
+  Zap,
 } from 'lucide-react';
 
 export const projects: Project[] = [
