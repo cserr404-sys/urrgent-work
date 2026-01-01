@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from '@/components/ui/badge';
-import { ArrowRight, Code, Database, Layers, ShieldCheck, Briefcase, GraduationCap, Award, CheckCircle, ExternalLink } from "lucide-react";
+import { ArrowRight, Code, Database, Layers, ShieldCheck, Briefcase, GraduationCap, Award, CheckCircle, ExternalLink, Download } from "lucide-react";
 import { skills, projects, experience, certificates } from "@/lib/data";
 import { getPlaceholderImage } from '@/lib/helpers';
 
@@ -25,7 +25,7 @@ export default function Home() {
                   A personal portfolio showcasing dynamic, database-driven projects with a focus on robust architecture, clean code, and seamless user experiences.
                 </p>
               </div>
-              <div className="flex flex-col gap-2 min-[400px]:flex-row">
+              <div className="flex flex-col gap-2 min-[400px]:flex-row flex-wrap">
                 <Button asChild size="lg" className="group">
                   <Link href="/projects">
                     View Projects
@@ -36,6 +36,12 @@ export default function Home() {
                   <Link href="/experience">
                     My Experience
                   </Link>
+                </Button>
+                <Button asChild size="lg" variant="outline">
+                  <a href="/resume.pdf" download="resume.pdf">
+                    <Download className="mr-2 h-5 w-5" />
+                    Download Resume
+                  </a>
                 </Button>
               </div>
             </div>

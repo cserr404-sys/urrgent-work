@@ -1,4 +1,6 @@
-import { Code } from 'lucide-react';
+import { Code, Github, Linkedin } from 'lucide-react';
+import { Button } from './ui/button';
+import Link from 'next/link';
 
 export function SiteFooter() {
   return (
@@ -16,12 +18,23 @@ export function SiteFooter() {
             >
               KD Labs
             </a>
-            . The source code is available on GitHub.
+            . © {new Date().getFullYear()} All rights reserved.
           </p>
         </div>
-        <p className="text-center text-sm text-muted-foreground">
-            © {new Date().getFullYear()} KD Labs. All rights reserved.
-        </p>
+        <div className="flex items-center gap-2">
+            <Button asChild variant="ghost" size="icon">
+                <Link href="https://github.com" target="_blank" rel="noreferrer">
+                    <Github className="h-5 w-5" />
+                    <span className="sr-only">GitHub</span>
+                </Link>
+            </Button>
+            <Button asChild variant="ghost" size="icon">
+                <Link href="https://linkedin.com" target="_blank" rel="noreferrer">
+                    <Linkedin className="h-5 w-5" />
+                    <span className="sr-only">LinkedIn</span>
+                </Link>
+            </Button>
+        </div>
       </div>
     </footer>
   );
