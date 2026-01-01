@@ -94,7 +94,7 @@ export function SiteHeader() {
         <div className="flex flex-1 items-center justify-end space-x-2">
           <nav className="flex items-center">
             <Button asChild variant="ghost" size="sm">
-                <Link href="/login">Admin Login</Link>
+                <Link href="/admin">Admin Login</Link>
             </Button>
             <ThemeToggle />
           </nav>
